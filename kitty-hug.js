@@ -1,12 +1,12 @@
-/* Little Love Studio — optional kitty hug add-on.
-   Keep this file beside little_love_surprise.html. */
+/* by bgtt */
 (() => {
   const DEFAULTS = {
-    title: "A tiny hug, just for you!",
-    message: "Sending you the warmest little kitty cuddle. 🐾",
+    title: "Mmmmwwwaahh 💋",
+    message: "Sending you the warmest little cuddle. 🐾",
     buttonText: "Back to your question 💗",
     closeText: "Close",
-    kittyFace: "ฅ^•ﻌ•^ฅ",
+    kittyImage: "https://i.pinimg.com/originals/69/de/ee/69deee885ca5fe8742306644f4dd558e.gif",
+    kittyAlt: "Cute kitty hug",
     hearts: ["♡", "💗", "✧", "💕"]
   };
 
@@ -25,8 +25,9 @@
       .kitty-hug-overlay.is-open .kitty-hug-card{transform:translateY(0) scale(1)}
       .kitty-hug-close{position:absolute;right:13px;top:11px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#ffe5f4;font-size:20px;cursor:pointer}
       .kitty-hug-art{height:180px;display:grid;place-items:center;position:relative;margin:3px 0 12px}
-      .kitty-hug-cat{position:relative;font-size:76px;line-height:1;filter:drop-shadow(0 8px 14px rgba(255,150,210,.2));animation:kitty-bounce 1.8s ease-in-out infinite}
-      .kitty-hug-arms{position:absolute;left:50%;top:100px;transform:translateX(-50%);font-size:43px;letter-spacing:18px;white-space:nowrap;animation:kitty-squeeze 1.8s ease-in-out infinite}
+      .kitty-hug-cat{position:relative;display:grid;place-items:center;filter:drop-shadow(0 8px 14px rgba(255,150,210,.2));animation:kitty-bounce 1.8s ease-in-out infinite}
+      .kitty-hug-img{width:130px;height:130px;object-fit:cover;border-radius:22px;border:2px solid rgba(255,204,235,.4)}
+      .kitty-hug-arms{position:absolute;left:50%;top:118px;transform:translateX(-50%);font-size:36px;letter-spacing:18px;white-space:nowrap;animation:kitty-squeeze 1.8s ease-in-out infinite;pointer-events:none}
       .kitty-hug-heart{position:absolute;font-size:21px;animation:kitty-float 2.4s ease-in-out infinite}
       .kitty-hug-heart.one{top:13px;left:18%}.kitty-hug-heart.two{top:29px;right:16%;animation-delay:.5s}.kitty-hug-heart.three{bottom:12px;right:23%;animation-delay:1s}
       .kitty-hug-title{font-size:23px;line-height:1.2;margin:8px 0;color:#ffe0f0}
@@ -53,8 +54,10 @@
         <button class="kitty-hug-close" type="button" aria-label="Close">×</button>
         <div class="kitty-hug-art" aria-hidden="true">
           <span class="kitty-hug-heart one">♡</span><span class="kitty-hug-heart two">💗</span><span class="kitty-hug-heart three">✧</span>
-          <div class="kitty-hug-cat">${escapeHTML(config.kittyFace)}</div>
-          <div class="kitty-hug-arms">🤍 🫂 🤍</div>
+          <div class="kitty-hug-cat">
+            <img class="kitty-hug-img" src="${escapeHTML(config.kittyImage)}" alt="${escapeHTML(config.kittyAlt)}" />
+          </div>
+          <div class="kitty-hug-arms">💋 🙉 💋</div>
         </div>
         <h2 class="kitty-hug-title" id="kittyHugTitle">${escapeHTML(config.title)}</h2>
         <p class="kitty-hug-message">${escapeHTML(config.message)}</p>
