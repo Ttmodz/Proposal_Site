@@ -57,7 +57,7 @@
           <div class="kitty-hug-cat">
             <img class="kitty-hug-img" src="${escapeHTML(config.kittyImage)}" alt="${escapeHTML(config.kittyAlt)}" />
           </div>
-          <div class="kitty-hug-arms">💋    💋</div>
+          <div class="kitty-hug-arms">💋    💞</div>
         </div>
         <h2 class="kitty-hug-title" id="kittyHugTitle">${escapeHTML(config.title)}</h2>
         <p class="kitty-hug-message">${escapeHTML(config.message)}</p>
